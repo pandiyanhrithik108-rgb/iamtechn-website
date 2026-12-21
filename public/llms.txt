@@ -1,0 +1,47 @@
+# IAMTECHNI
+
+> Software development, web engineering, AI & RAG systems, cloud DevOps, digital marketing, and live online technical training headquartered in Puducherry, serving Pondicherry, Chennai, Coimbatore, Madurai, and businesses across Tamil Nadu and India.
+
+IAMTECHNI builds custom, type-safe web platforms, e-commerce storefronts, mobile applications, enterprise software, and private AI workflows. Upon final project delivery and settlement, clients receive complete ownership with no vendor lock-in.
+
+- Website: https://www.iamtechni.in/
+- Sitemap: https://www.iamtechni.in/sitemap.xml
+- Phone: +91 93859 48951 / +91 74181 20053
+- Email: info@iamtechni.in
+- Headquarters: Puducherry (Pondicherry), India
+
+## Core Engineering Services
+
+- [Services Directory](https://www.iamtechni.in/services): Overview of all 13 engineering and growth disciplines.
+- [Web Development Services](https://www.iamtechni.in/services/web-development): Custom React, Next.js, and TypeScript corporate sites and web portals.
+- [E-Commerce Development](https://www.iamtechni.in/services/ecommerce): Headless B2B/D2C storefronts with UPI, Razorpay, Stripe, and live inventory sync.
+- [Custom Software Development](https://www.iamtechni.in/services/custom-software): Bespoke ERPs, SaaS platforms, customer portals, and event-driven APIs.
+- [Mobile App Development](https://www.iamtechni.in/services/mobile-apps): Native-grade iOS, Android, React Native, and Flutter applications.
+- [AI & Machine Learning](https://www.iamtechni.in/services/ai-machine-learning): Private RAG knowledge assistants, document intelligence, and LLM automation.
+- [Data Analytics & BI](https://www.iamtechni.in/services/data-analytics): ETL pipelines, data warehousing, Power BI dashboards, and predictive analytics.
+- [Cloud & DevOps](https://www.iamtechni.in/services/cloud-devops): AWS and Azure cloud architecture, Docker, Kubernetes, and automated CI/CD.
+- [Cybersecurity](https://www.iamtechni.in/services/cybersecurity): OWASP Top-10 audits, application hardening, RBAC, and vulnerability testing.
+- [Digital Marketing & SEO](https://www.iamtechni.in/services/digital-marketing): Technical SEO, local search optimization, Core Web Vitals, and GA4 analytics.
+- [UI/UX Design](https://www.iamtechni.in/services/ui-ux-design): User research, Figma prototyping, WCAG 2.2 AA accessible design systems.
+- [IT Consulting](https://www.iamtechni.in/services/it-consulting): Vendor-neutral architecture audits, modernization roadmaps, and technical advisory.
+- [Technical Training](https://www.iamtechni.in/services/training): Live online instructor-led training programs for engineers and graduates.
+- [Robotics & IoT Software](https://www.iamtechni.in/services/robotics): ROS2 middleware bridges, edge vision, WebRTC teleoperation, and fleet telemetry.
+
+## Business Solutions & Industries
+
+- [Business Solutions](https://www.iamtechni.in/solutions): Workflow automation, AI document search, KPI dashboards, cloud & app modernization.
+- [Industry Practices](https://www.iamtechni.in/industries): Education, Retail, Healthcare Administration, Professional Services, Manufacturing, Startups, SMEs.
+- [Case Studies](https://www.iamtechni.in/case-studies): Production architecture breakdowns and verified engineering outcomes.
+- [Engineering Insights](https://www.iamtechni.in/insights): Technical articles on enterprise RAG architecture, cloud FinOps, and Core Web Vitals.
+- [Technology Stack](https://www.iamtechni.in/technology): Production frameworks, databases, AI stacks, and cloud runtimes.
+
+## Live Online Technical Training & Internships
+
+- [Training Catalog](https://www.iamtechni.in/training): 13 live online tracks covering Full Stack, Python, .NET, AWS, Azure, AI, ML, GenAI, DevOps, Cybersecurity, and Digital Marketing.
+- [Student Internship](https://www.iamtechni.in/internship/student) & [Professional Internship](https://www.iamtechni.in/internship/professional)
+- [Certificate Verification](https://www.iamtechni.in/verify): Authenticate official IAMTECHNI internship and training credentials.
+
+## Regional Coverage
+
+- [All Service & Training Locations](https://www.iamtechni.in/locations): Dedicated pages for Pondicherry, Chennai, Coimbatore, Madurai, Trichy, Salem, Erode, Vellore, Cuddalore, Villupuram, and Tamil Nadu.
+- [About IAMTECHNI](https://www.iamtechni.in/about) | [FAQ](https://www.iamtechni.in/faq) | [Careers](https://www.iamtechni.in/careers) | [Contact](https://www.iamtechni.in/contact) | [Request Consultation](https://www.iamtechni.in/contact/consultation)

@@ -1,0 +1,260 @@
+{
+  "$schema": "https://openapi.vercel.sh/vercel.json",
+  "framework": "vite",
+  "buildCommand": "npm run build",
+  "outputDirectory": "dist",
+  "cleanUrls": true,
+  "trailingSlash": false,
+  "functions": {
+    "api/**/*.ts": {
+      "maxDuration": 30
+    }
+  },
+  "redirects": [
+    {
+      "source": "/:path*",
+      "has": [{ "type": "host", "value": "iamtechni.in" }],
+      "destination": "https://www.iamtechni.in/:path*",
+      "statusCode": 301
+    },
+    {
+      "source": "/custom-software-development-pondicherry/:path*",
+      "destination": "/software-development-company-pondicherry",
+      "statusCode": 301
+    },
+    {
+      "source": "/seo-company-pondicherry/:path*",
+      "destination": "/local-seo-services-pondicherry",
+      "statusCode": 301
+    },
+    {
+      "source": "/seo-company-pondicherry",
+      "destination": "/local-seo-services-pondicherry",
+      "statusCode": 301
+    },
+    {
+      "source": "/consultation",
+      "destination": "/contact/consultation",
+      "statusCode": 301
+    },
+    {
+      "source": "/consultation/",
+      "destination": "/contact/consultation",
+      "statusCode": 301
+    },
+    {
+      "source": "/courses",
+      "destination": "/training",
+      "statusCode": 301
+    },
+    {
+      "source": "/courses/",
+      "destination": "/training",
+      "statusCode": 301
+    },
+    {
+      "source": "/services/mobile",
+      "destination": "/services/mobile-apps",
+      "statusCode": 301
+    },
+    {
+      "source": "/services/mobile/",
+      "destination": "/services/mobile-apps",
+      "statusCode": 301
+    },
+    {
+      "source": "/services/cloud",
+      "destination": "/services/cloud-devops",
+      "statusCode": 301
+    },
+    {
+      "source": "/services/cloud/",
+      "destination": "/services/cloud-devops",
+      "statusCode": 301
+    },
+    {
+      "source": "/services/marketing",
+      "destination": "/services/digital-marketing",
+      "statusCode": 301
+    },
+    {
+      "source": "/services/marketing/",
+      "destination": "/services/digital-marketing",
+      "statusCode": 301
+    },
+    {
+      "source": "/services/website-development",
+      "destination": "/services/web-development",
+      "statusCode": 301
+    },
+    {
+      "source": "/services/website-development/",
+      "destination": "/services/web-development",
+      "statusCode": 301
+    },
+    {
+      "source": "/services/ecommerce-development",
+      "destination": "/services/ecommerce",
+      "statusCode": 301
+    },
+    {
+      "source": "/services/ecommerce-development/",
+      "destination": "/services/ecommerce",
+      "statusCode": 301
+    },
+    {
+      "source": "/services/custom-software-development",
+      "destination": "/services/custom-software",
+      "statusCode": 301
+    },
+    {
+      "source": "/services/custom-software-development/",
+      "destination": "/services/custom-software",
+      "statusCode": 301
+    },
+    {
+      "source": "/services/mobile-app-development",
+      "destination": "/services/mobile-apps",
+      "statusCode": 301
+    },
+    {
+      "source": "/services/mobile-app-development/",
+      "destination": "/services/mobile-apps",
+      "statusCode": 301
+    },
+    {
+      "source": "/services/cloud-computing",
+      "destination": "/services/cloud-devops",
+      "statusCode": 301
+    },
+    {
+      "source": "/services/cloud-computing/",
+      "destination": "/services/cloud-devops",
+      "statusCode": 301
+    },
+    {
+      "source": "/services/devops",
+      "destination": "/services/cloud-devops",
+      "statusCode": 301
+    },
+    {
+      "source": "/services/devops/",
+      "destination": "/services/cloud-devops",
+      "statusCode": 301
+    },
+    {
+      "source": "/services/cloud-migration",
+      "destination": "/services/cloud-devops",
+      "statusCode": 301
+    },
+    {
+      "source": "/services/cloud-migration/",
+      "destination": "/services/cloud-devops",
+      "statusCode": 301
+    },
+    {
+      "source": "/services/robotics-emerging-tech",
+      "destination": "/services/robotics",
+      "statusCode": 301
+    },
+    {
+      "source": "/services/robotics-emerging-tech/",
+      "destination": "/services/robotics",
+      "statusCode": 301
+    },
+    {
+      "source": "/services/seo",
+      "destination": "/services/digital-marketing",
+      "statusCode": 301
+    },
+    {
+      "source": "/services/seo/",
+      "destination": "/services/digital-marketing",
+      "statusCode": 301
+    },
+    {
+      "source": "/services/social-media-marketing",
+      "destination": "/services/digital-marketing",
+      "statusCode": 301
+    },
+    {
+      "source": "/services/social-media-marketing/",
+      "destination": "/services/digital-marketing",
+      "statusCode": 301
+    },
+    {
+      "source": "/services/generative-ai",
+      "destination": "/services/ai-machine-learning",
+      "statusCode": 301
+    },
+    {
+      "source": "/services/generative-ai/",
+      "destination": "/services/ai-machine-learning",
+      "statusCode": 301
+    },
+    {
+      "source": "/services/web",
+      "destination": "/services/web-development",
+      "statusCode": 301
+    },
+    {
+      "source": "/services/web/",
+      "destination": "/services/web-development",
+      "statusCode": 301
+    },
+    {
+      "source": "/services/ai",
+      "destination": "/services/ai-machine-learning",
+      "statusCode": 301
+    },
+    {
+      "source": "/services/ai/",
+      "destination": "/services/ai-machine-learning",
+      "statusCode": 301
+    }
+  ],
+  "headers": [
+    {
+      "source": "/(.*)",
+      "headers": [
+        { "key": "X-Frame-Options", "value": "SAMEORIGIN" },
+        { "key": "X-Content-Type-Options", "value": "nosniff" },
+        { "key": "Referrer-Policy", "value": "strict-origin-when-cross-origin" },
+        { "key": "Permissions-Policy", "value": "camera=(), microphone=(), geolocation=()" },
+        { "key": "Strict-Transport-Security", "value": "max-age=63072000; includeSubDomains; preload" },
+        {
+          "key": "Content-Security-Policy",
+          "value": "default-src 'self'; script-src 'self' 'unsafe-inline' 'unsafe-eval' https://apis.google.com https://www.gstatic.com; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src 'self' https://fonts.gstatic.com data:; img-src 'self' data: https: blob:; connect-src 'self' https://*.firebaseio.com https://*.googleapis.com https://*.firebaseapp.com https://identitytoolkit.googleapis.com https://securetoken.googleapis.com https://api.emailjs.com;"
+        }
+      ]
+    },
+    {
+      "source": "/admin",
+      "headers": [{ "key": "X-Robots-Tag", "value": "noindex, nofollow" }]
+    },
+    {
+      "source": "/verify/:path+",
+      "headers": [{ "key": "X-Robots-Tag", "value": "noindex" }]
+    },
+    {
+      "source": "/api/:path*",
+      "headers": [{ "key": "X-Robots-Tag", "value": "noindex, nofollow" }]
+    },
+    {
+      "source": "/assets/(.*)",
+      "headers": [
+        { "key": "Cache-Control", "value": "public, max-age=31536000, immutable" }
+      ]
+    },
+    {
+      "source": "/(.*)\\.(webp|png|jpg|jpeg|svg|ico|woff2)",
+      "headers": [
+        { "key": "Cache-Control", "value": "public, max-age=2592000, stale-while-revalidate=86400" }
+      ]
+    }
+  ],
+  "rewrites": [
+    { "source": "/admin", "destination": "/admin/index.html" },
+    { "source": "/verify/:path+", "destination": "/verify/index.html" }
+  ]
+}
